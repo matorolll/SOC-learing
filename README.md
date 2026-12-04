@@ -535,3 +535,4 @@ Overall, this month and throughout the year, I completed 4,444 tasks, took part 
 | 335| 01.12.2026 | Entering Monitoring AWS Services Logging                   | SOC LEVEL 2 path - 7 Tasks |
 | 336| 02.12.2026 | Continuing Monitoring AWS Services Logging                 | SOC LEVEL 2 path - 8 Tasks |
 | 337| 03.12.2026 | Continuing Monitoring AWS Services Logging                 | SOC LEVEL 2 path - 7 Tasks |
+| 338| 04.12.2026 | Completing Monitoring AWS Services Logging                 | SOC LEVEL 2 path - 7 Tasks |
