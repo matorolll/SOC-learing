@@ -536,4 +536,5 @@ Overall, this month and throughout the year, I completed 4,444 tasks, took part 
 | 336| 02.12.2026 | Continuing Monitoring AWS Services Logging                 | SOC LEVEL 2 path - 8 Tasks |
 | 337| 03.12.2026 | Continuing Monitoring AWS Services Logging                 | SOC LEVEL 2 path - 7 Tasks |
 | 338| 04.12.2026 | Completing Monitoring AWS Services Logging                 | SOC LEVEL 2 path - 7 Tasks |
-| 339| 05.12.2026 | Completing Rubber Stamp CTF                                | SOC LEVEL 2 path - 22 Tasks |
+| 339| 05.12.2026 | Entering Rubber Stamp CTF                                  | SOC LEVEL 2 path - 22 Tasks |
+| 340| 06.12.2026 | Completing Rubber Stamp CTF                                | SOC LEVEL 2 path - 10 Tasks |
