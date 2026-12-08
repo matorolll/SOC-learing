@@ -539,4 +539,5 @@ Overall, this month and throughout the year, I completed 4,444 tasks, took part 
 | 339| 05.12.2026 | Entering Rubber Stamp CTF                                  | SOC LEVEL 2 path - 22 Tasks |
 | 340| 06.12.2026 | Completing Rubber Stamp CTF                                | SOC LEVEL 2 path - 10 Tasks |
 | 341| 07.12.2026 | Entering Sigma Language                                    | SOC LEVEL 2 path - 11 Tasks |
+| 342| 08.12.2026 | Completing Sigma Language                                  | SOC LEVEL 2 path - 8 Tasks |
 
