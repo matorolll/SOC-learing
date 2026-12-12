@@ -543,4 +543,5 @@ Overall, this month and throughout the year, I completed 4,444 tasks, took part 
 | 343| 09.12.2026 | Completing Sigma Language                                  | SOC LEVEL 2 path - 8 Tasks |
 | 344| 10.12.2026 | Entering SigHunt                                           | SOC LEVEL 2 path - 17 Tasks |
 | 345| 11.12.2026 | Completing SigHunt                                         | SOC LEVEL 2 path - 18 Tasks |
+| 346| 12.12.2026 | Entering Monitoring AWS Workloads                          | SOC LEVEL 2 path - 7 Tasks |
 
