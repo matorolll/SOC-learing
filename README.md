@@ -546,4 +546,5 @@ Overall, this month and throughout the year, I completed 4,444 tasks, took part 
 | 346| 12.12.2026 | Entering Monitoring AWS Workloads                          | SOC LEVEL 2 path - 7 Tasks |
 | 347| 13.12.2026 | Completing Monitoring AWS Workloads                        | SOC LEVEL 2 path - 5 Tasks |
 | 348| 14.12.2026 | Entering Holiday CTF events path                           | Advent of Cyber 2026 path - 30 Tasks |
+| 349| 15.12.2026 | Completing Day 2-3 Holiday CTF events path                 | Advent of Cyber 2026 path - 23 Tasks |
 
