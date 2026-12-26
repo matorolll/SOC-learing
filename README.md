@@ -557,3 +557,4 @@ Overall, this month and throughout the year, I completed 4,444 tasks, took part 
 | 357| 23.12.2026 | Completing Day 16 Holiday CTF events path                  | Advent of Cyber 2026 path - 13 Tasks |
 | 358| 24.12.2026 | Holiday Break                                              | Advent of Cyber 2026 path - 0 Tasks |
 | 359| 25.12.2026 | Completing Day 17 Holiday CTF events path                  | Advent of Cyber 2026 path - 16 Tasks |
+| 360| 26.12.2026 | Completing Day 18 Holiday CTF events path                  | Advent of Cyber 2026 path - 14 Tasks |
